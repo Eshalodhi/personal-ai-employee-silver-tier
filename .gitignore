@@ -1,0 +1,22 @@
+# OAuth credentials — never commit these
+credentials.json
+token.json
+
+# Node modules
+mcp_servers/email_mcp/node_modules/
+
+# Scheduled task logs
+scheduled_tasks/logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.tmp

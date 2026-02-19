@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const {spawnSync:s}=require\\(''child_process''\\); const r=s\\(''git'',[''remote'',''-v''],{encoding:''utf8'',shell:true,cwd:process.cwd\\(\\)}\\); console.log\\(''cwd:'',process.cwd\\(\\)\\); console.log\\(r.stdout||r.stderr\\);\")",
+      "Bash(node:*)"
+    ]
+  }
+}

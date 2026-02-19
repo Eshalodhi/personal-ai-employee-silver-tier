@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "8babd04d01b2c096",
+    "type": "split",
+    "children": [
+      {
+        "id": "56811e768a3a6ad9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a523b3779c06eb3",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "415ee75e34d67420",
+    "type": "split",
+    "children": [
+      {
+        "id": "b70c2918a00001bb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c47d71e6d7f9520c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4a6c7119378c946b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "56d501c3199b0222",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7862331a34b9b8d6",
+    "type": "split",
+    "children": [
+      {
+        "id": "cd66fb06f874d058",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4656e41f4adb51c7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "cbd7d773ae779b16",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d5d7ccaff144d8dd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "03a62e9406153d62",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "141030b40f1349fd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3a523b3779c06eb3",
+  "lastOpenFiles": [
+    "Needs_Action/EMAIL_Webinar_on_Fundamentals_of_Zakat_2026-02-19.md",
+    "Needs_Action/EMAIL_This_Ramzan_Give_Celebrate_Dil_Khol_Ke_Allied_Bank_2026-02-19.md",
+    "Needs_Action/EMAIL_Hackathon_Survival_Guide_2026-02-18.md",
+    "Needs_Action/EMAIL_View_your_Snapchat_messages_2026-02-18.md",
+    "Needs_Action/EMAIL_Youve_got_a_Memory_to_look_back_on_2_2026-02-18.md",
+    "Needs_Action/EMAIL_Dont_miss_out_Allied_Bank_WhatsApp_Only_offers_wai_2026-02-18.md",
+    "Needs_Action/EMAIL_Your_VIP_Pass_to_New_Freelance_Projects_Join_Now_2_2026-02-18.md",
+    "Needs_Action/EMAIL_Youve_got_a_Memory_to_look_back_on_2026-02-18.md",
+    "Needs_Action/EMAIL_Your_VIP_Pass_to_New_Freelance_Projects_Join_Now_2026-02-18.md",
+    "Needs_Action/EMAIL_1_million_free_BYOK_requests_mo_2026-02-18.md",
+    "Needs_Action/EMAIL_Allied_Bank_is_now_on_WhatsApp_Join_today_2026-02-18.md",
+    "Needs_Action/EMAIL_Follow_us_on_LinkedIn_for_Exciting_Updates_Job_Ope_2_2026-02-18.md",
+    "Needs_Action/EMAIL_Stay_secure_informed_with_Allied_Bank_Follow_us_on_4_2026-02-18.md",
+    "Needs_Action/EMAIL_Make_Your_CS_Classes_Way_Easier_and_More_Fun_2026-02-18.md",
+    "Needs_Action/EMAIL_Security_alert_2_2026-02-18.md",
+    "Needs_Action/EMAIL_Action_Required_npm_security_changes_Phase_1_start_2026-02-18.md",
+    "Needs_Action/EMAIL_Get_exclusive_Allied_Bank_deals_updates_on_WhatsAp_2_2026-02-18.md",
+    "Needs_Action/EMAIL_Our_Summer_Glow_Up_2026-02-18.md",
+    "Needs_Action/EMAIL_New_models_and_precision_tool_calling_endpoints_2026-02-18.md",
+    "Needs_Action/EMAIL_Get_exclusive_Allied_Bank_deals_updates_on_WhatsAp_2026-02-18.md",
+    "Needs_Action/EMAIL_Follow_us_on_LinkedIn_for_Exciting_Updates_Job_Ope_2026-02-18.md",
+    "Needs_Action/EMAIL_Codédex_Team_Vlog_2026-02-18.md",
+    "Needs_Action/EMAIL_Embedding_models_a_new_SDK_and_price_drops_2026-02-18.md",
+    "Needs_Action/EMAIL_Now_Chat_in_Urdu_on_myABL_WhatsApp_2_2026-02-18.md",
+    "Needs_Action/EMAIL_Join_Allied_Bank_on_WhatsApp_Stay_Protected_Inform_2026-02-18.md",
+    "Needs_Action/EMAIL_Now_Chat_in_Urdu_on_myABL_WhatsApp_2026-02-18.md",
+    "mcp_servers/email_mcp/send_test.mjs",
+    "scheduled_tasks/daily_summary.bat",
+    "scheduled_tasks/process_emails.bat",
+    "scheduled_tasks/morning_briefing.bat",
+    "scheduled_tasks",
+    "mcp_servers/email_mcp/package-lock.json",
+    "mcp_servers/email_mcp/node_modules/googleapis/build/src/apis/safebrowsing/v5.d.ts",
+    "mcp_servers/email_mcp/node_modules/googleapis/build/src/apis/pagespeedonline/v5.d.ts",
+    "mcp_servers/email_mcp/node_modules/googleapis/build/src/apis/sheets/v4.d.ts",
+    "mcp_servers/email_mcp/node_modules/googleapis/build/src/apis/safebrowsing/v4.d.ts"
+  ]
+}

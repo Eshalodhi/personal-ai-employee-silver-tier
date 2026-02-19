@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["mcp_servers/email_mcp/index.js"],
+      "cwd": "D:\\coding\\hackaton\\hac_0\\AI_Employee_Vault"
+    }
+  }
+}
